@@ -218,9 +218,8 @@ html.hero-anim .hero-full__brand,html.hero-anim .hero-full__cta-wrap{opacity:0}
 .showcase__stage{position:relative;width:100%;height:clamp(360px,36vw,500px);margin-top:clamp(36px,4.5vw,56px);overflow:visible;user-select:none;touch-action:pan-y;cursor:grab}
 .showcase__stage.is-dragging{cursor:grabbing}
 .showcase__track{position:relative;width:100%;height:100%}
-.showcase__card{position:absolute;left:50%;top:50%;width:clamp(230px,26vw,370px);aspect-ratio:3/3.85;border-radius:var(--r);overflow:hidden;background:var(--navy-2);box-shadow:0 24px 56px rgba(11,31,63,.18);transform:translate3d(-50%,-50%,0);will-change:transform,opacity;cursor:pointer}
+.showcase__card{position:absolute;left:50%;top:50%;width:clamp(230px,26vw,370px);aspect-ratio:3/3.85;border-radius:var(--r);overflow:hidden;background:var(--navy-2);box-shadow:0 24px 56px rgba(11,31,63,.18);transform:translate3d(-50%,-50%,0);will-change:transform,opacity;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:pan-y}
 .showcase__card>img{width:100%;height:100%;object-fit:cover;pointer-events:none;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
-.showcase__card.is-center:hover>img{transform:scale(1.04)}
 .showcase__card::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(11,31,63,.76) 0%,rgba(11,31,63,.16) 40%,transparent 68%);pointer-events:none;z-index:1}
 .showcase__dim{position:absolute;inset:0;background:var(--navy);opacity:0;pointer-events:none;z-index:2}
 .showcase__info{position:absolute;left:20px;right:72px;bottom:20px;z-index:3;color:#fff;transition:opacity .4s cubic-bezier(.2,.7,.2,1),transform .4s cubic-bezier(.2,.7,.2,1)}
@@ -229,17 +228,20 @@ html.hero-anim .hero-full__brand,html.hero-anim .hero-full__cta-wrap{opacity:0}
 .showcase__info p{font-size:13px;color:rgba(255,255,255,.86);margin-top:4px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .showcase__go{position:absolute;right:16px;bottom:16px;z-index:3;width:42px;height:42px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;box-shadow:0 6px 18px rgba(11,31,63,.22);transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .35s}
 .showcase__go .ico{width:18px;height:18px}
-.showcase__card.is-center .showcase__go:hover{transform:rotate(45deg) scale(1.06)}
 .showcase__card--enquire .showcase__info{right:20px;bottom:70px}
 .showcase__enquire{position:absolute;left:20px;bottom:18px;z-index:3;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px 0 12px;border-radius:999px;background:#fff;color:var(--navy);font-size:13.5px;font-weight:600;box-shadow:0 6px 18px rgba(11,31,63,.22);transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .35s,background .25s}
 .showcase__enquire .ico{width:17px;height:17px}
-.showcase__card.is-center .showcase__enquire:hover{transform:translateY(-2px);background:var(--soft)}
 .showcase__card:not(.is-center) .showcase__info,.showcase__card:not(.is-center) .showcase__go,.showcase__card:not(.is-center) .showcase__enquire{opacity:0;transform:translateY(8px) scale(.92);pointer-events:none}
 .showcase__nav{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:28px}
 .showcase__btn{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(11,31,63,.32);background:var(--paper);color:var(--navy);display:grid;place-items:center;transition:background .3s,color .3s,border-color .3s,transform .3s}
-.showcase__btn:hover{background:var(--navy);color:#fff;border-color:var(--navy);transform:scale(1.06)}
 .showcase__btn:active{transform:scale(.95)}
 .showcase__btn .ico{width:18px;height:18px}
+@media (hover:hover){
+  .showcase__card.is-center:hover>img{transform:scale(1.04)}
+  .showcase__card.is-center .showcase__go:hover{transform:rotate(45deg) scale(1.06)}
+  .showcase__card.is-center .showcase__enquire:hover{transform:translateY(-2px);background:var(--soft)}
+  .showcase__btn:hover{background:var(--navy);color:#fff;border-color:var(--navy);transform:scale(1.06)}
+}
 @media (min-width:1081px){
   .showcase__stage{height:clamp(320px,27vw,390px)}
   .showcase__card{width:clamp(285px,24vw,355px);aspect-ratio:1/1.04}

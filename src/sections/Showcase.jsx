@@ -154,15 +154,16 @@ export default function Showcase({ id, kicker = 'Experiences', title, subtitle, 
     let startY = 0;
     let startPos = 0;
     let pointerId = null;
+    let downCard = null;
     let downIndex = -1;
     let wasCenter = false;
     let suppressClickUntil = 0;
 
     const onPointerDown = (e) => {
       if (e.button > 0 || e.target.closest('a, button')) return;
-      const card = e.target.closest('.showcase__card');
-      downIndex = card ? Number(card.dataset.index) : -1;
-      wasCenter = Boolean(card && (card.classList.contains('is-center') || downIndex === mod(Math.round(state.pos))));
+      downCard = e.target.closest('.showcase__card');
+      downIndex = downCard ? Number(downCard.dataset.index) : -1;
+      wasCenter = Boolean(downCard && (downCard.classList.contains('is-center') || downIndex === mod(Math.round(state.pos))));
       dragging = true;
       moved = false;
       captured = false;
@@ -183,7 +184,7 @@ export default function Showcase({ id, kicker = 'Experiences', title, subtitle, 
       const dy = e.clientY - startY;
       const threshold = e.pointerType === 'touch' ? 14 : 6;
       if (!moved) {
-        if (Math.abs(dy) > Math.abs(dx) && Math.abs(dy) > 8) {
+        if (Math.abs(dy) > Math.abs(dx) && Math.abs(dy) > threshold) {
           dragging = false;
           scheduleAuto(2400);
           return;
@@ -208,8 +209,10 @@ export default function Showcase({ id, kicker = 'Experiences', title, subtitle, 
     const endDrag = (e) => {
       if (!dragging) return;
       const didMove = moved;
+      const tappedCard = downCard;
       dragging = false;
       moved = false;
+      downCard = null;
       stage.classList.remove('is-dragging');
       if (captured) {
         captured = false;
@@ -219,11 +222,21 @@ export default function Showcase({ id, kicker = 'Experiences', title, subtitle, 
           // ignore release errors
         }
       }
+      if (!didMove && e?.type === 'pointerup' && e.pointerType !== 'mouse' && tappedCard && !e.target.closest('a, button')) {
+        const href = tappedCard.dataset.href;
+        if (href) {
+          suppressClickUntil = performance.now() + 450;
+          navigate(href);
+          return;
+        }
+      }
       if (didMove && e?.type !== 'pointercancel') {
         suppressClickUntil = performance.now() + 350;
         animateTo(Math.round(state.pos), 0.55, 'power3.out');
-      } else {
+      } else if (Math.abs(state.pos - Math.round(state.pos)) > 0.01) {
         animateTo(Math.round(state.pos), 0.35, 'power3.out');
+      } else {
+        scheduleAuto(2400);
       }
     };
 
@@ -238,7 +251,10 @@ export default function Showcase({ id, kicker = 'Experiences', title, subtitle, 
           e.preventDefault();
           return;
         }
-        const isCurrent = i === mod(Math.round(state.pos)) || (wasCenter && i === downIndex);
+        const isCurrent =
+          matchMedia('(max-width: 1080px)').matches ||
+          i === mod(Math.round(state.pos)) ||
+          (wasCenter && i === downIndex);
         if (!isCurrent) {
           e.preventDefault();
           goToIndex(i);
@@ -267,13 +283,17 @@ export default function Showcase({ id, kicker = 'Experiences', title, subtitle, 
       if (paused) stopAuto();
       else scheduleAuto(1600);
     };
-    const onEnter = () => setPause(true);
-    const onLeave = () => setPause(false);
+    const onEnter = (e) => {
+      if (e.pointerType === 'mouse') setPause(true);
+    };
+    const onLeave = (e) => {
+      if (e.pointerType === 'mouse') setPause(false);
+    };
     const navEl = sec.querySelector('.showcase__nav');
-    stage.addEventListener('mouseenter', onEnter);
-    stage.addEventListener('mouseleave', onLeave);
-    navEl?.addEventListener('mouseenter', onEnter);
-    navEl?.addEventListener('mouseleave', onLeave);
+    stage.addEventListener('pointerenter', onEnter);
+    stage.addEventListener('pointerleave', onLeave);
+    navEl?.addEventListener('pointerenter', onEnter);
+    navEl?.addEventListener('pointerleave', onLeave);
 
     const onFocusIn = () => setPause(true);
     const onFocusOut = (e) => {
@@ -326,10 +346,10 @@ export default function Showcase({ id, kicker = 'Experiences', title, subtitle, 
       stage.removeEventListener('pointercancel', endDrag);
       cardHandlers.forEach(([c, fn]) => c.removeEventListener('click', fn));
       sec.removeEventListener('keydown', onKeyDown);
-      stage.removeEventListener('mouseenter', onEnter);
-      stage.removeEventListener('mouseleave', onLeave);
-      navEl?.removeEventListener('mouseenter', onEnter);
-      navEl?.removeEventListener('mouseleave', onLeave);
+      stage.removeEventListener('pointerenter', onEnter);
+      stage.removeEventListener('pointerleave', onLeave);
+      navEl?.removeEventListener('pointerenter', onEnter);
+      navEl?.removeEventListener('pointerleave', onLeave);
       sec.removeEventListener('focusin', onFocusIn);
       sec.removeEventListener('focusout', onFocusOut);
       document.removeEventListener('visibilitychange', onVisChange);
