@@ -1,0 +1,191 @@
+{
+ "cliff": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Varkala_cliff_06.jpg/1920px-Varkala_cliff_06.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Varkala_cliff_06.jpg/960px-Varkala_cliff_06.jpg",
+  "alt": "Varkala cliff and beach with breaking waves",
+  "credit": "Ganesh Mohan T",
+  "licence": "CC BY-SA 4.0",
+  "title": "Varkala cliff 06.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Varkala_cliff_06.jpg"
+ },
+ "sunsetCliff": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Varkala_Cliff_by_KS.jpg/1920px-Varkala_Cliff_by_KS.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Varkala_Cliff_by_KS.jpg/960px-Varkala_Cliff_by_KS.jpg",
+  "alt": "Varkala cliff lit up at dusk",
+  "credit": "Krissubh",
+  "licence": "CC BY-SA 4.0",
+  "title": "Varkala Cliff by KS.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Varkala_Cliff_by_KS.jpg"
+ },
+ "sand": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Varkala_Beach_04.jpg/1920px-Varkala_Beach_04.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Varkala_Beach_04.jpg/960px-Varkala_Beach_04.jpg",
+  "alt": "People sitting on Varkala beach facing the sea",
+  "credit": "BinoBose",
+  "licence": "CC BY-SA 4.0",
+  "title": "Varkala Beach 04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Varkala_Beach_04.jpg"
+ },
+ "cove": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Varkala_Beach_02.jpg/1920px-Varkala_Beach_02.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Varkala_Beach_02.jpg/960px-Varkala_Beach_02.jpg",
+  "alt": "Rocky end of a Varkala beach",
+  "credit": "BinoBose",
+  "licence": "CC BY-SA 4.0",
+  "title": "Varkala Beach 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Varkala_Beach_02.jpg"
+ },
+ "path": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Varkala_Beach_07.jpg/1920px-Varkala_Beach_07.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Varkala_Beach_07.jpg/960px-Varkala_Beach_07.jpg",
+  "alt": "Cliff-top garden path above the sea",
+  "credit": "BinoBose",
+  "licence": "CC BY-SA 4.0",
+  "title": "Varkala Beach 07.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Varkala_Beach_07.jpg"
+ },
+ "hut": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Varkala_Beach_06.jpg/1920px-Varkala_Beach_06.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Varkala_Beach_06.jpg/960px-Varkala_Beach_06.jpg",
+  "alt": "Tiled-roof house among palms in Varkala",
+  "credit": "BinoBose",
+  "licence": "CC BY-SA 4.0",
+  "title": "Varkala Beach 06.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Varkala_Beach_06.jpg"
+ },
+ "kappil": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Lake_view_at_kappil_taken_from_moving_train_-_panoramio.jpg/1920px-Lake_view_at_kappil_taken_from_moving_train_-_panoramio.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Lake_view_at_kappil_taken_from_moving_train_-_panoramio.jpg/960px-Lake_view_at_kappil_taken_from_moving_train_-_panoramio.jpg",
+  "alt": "Palm trees along the water at Kappil",
+  "credit": "Arun Muralidhar",
+  "licence": "CC BY-SA 3.0",
+  "title": "Lake view at kappil taken from moving train - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lake_view_at_kappil_taken_from_moving_train_-_panoramio.jpg"
+ },
+ "kayak": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Tripjodi_Kayaking.jpg/1920px-Tripjodi_Kayaking.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Tripjodi_Kayaking.jpg/960px-Tripjodi_Kayaking.jpg",
+  "alt": "Two people paddling a yellow kayak",
+  "credit": "Tripjodi",
+  "licence": "CC BY-SA 4.0",
+  "title": "Tripjodi Kayaking.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tripjodi_Kayaking.jpg"
+ },
+ "mangrove": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mangrove_Arch_Boat_Ashtamudi_Kollam_Kerala_Mar22_A7C_01490.jpg/1920px-Mangrove_Arch_Boat_Ashtamudi_Kollam_Kerala_Mar22_A7C_01490.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mangrove_Arch_Boat_Ashtamudi_Kollam_Kerala_Mar22_A7C_01490.jpg/960px-Mangrove_Arch_Boat_Ashtamudi_Kollam_Kerala_Mar22_A7C_01490.jpg",
+  "alt": "Small boat passing under mangroves",
+  "credit": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.\n\n\n\nPlease do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+  "licence": "CC BY-SA 4.0",
+  "title": "Mangrove Arch Boat Ashtamudi Kollam Kerala Mar22 A7C 01490.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mangrove_Arch_Boat_Ashtamudi_Kollam_Kerala_Mar22_A7C_01490.jpg"
+ },
+ "island": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Kerala_Backwaters_-_Canal_near_Chamabakulam.jpg/1920px-Kerala_Backwaters_-_Canal_near_Chamabakulam.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Kerala_Backwaters_-_Canal_near_Chamabakulam.jpg/960px-Kerala_Backwaters_-_Canal_near_Chamabakulam.jpg",
+  "alt": "Palm-lined backwater channel in Kerala",
+  "credit": "Ingo Mehling",
+  "licence": "CC BY-SA 4.0",
+  "title": "Kerala Backwaters - Canal near Chamabakulam.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kerala_Backwaters_-_Canal_near_Chamabakulam.jpg"
+ },
+ "temple": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Janardanaswamitemple-Small-shrine.jpg/1920px-Janardanaswamitemple-Small-shrine.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Janardanaswamitemple-Small-shrine.jpg/960px-Janardanaswamitemple-Small-shrine.jpg",
+  "alt": "Temple tower in Varkala",
+  "credit": "Tuzanna",
+  "licence": "CC BY-SA 4.0",
+  "title": "Janardanaswamitemple-Small-shrine.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Janardanaswamitemple-Small-shrine.jpg"
+ },
+ "fort": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Anchuthengu_Fort_2024_07.jpg/1920px-Anchuthengu_Fort_2024_07.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Anchuthengu_Fort_2024_07.jpg/960px-Anchuthengu_Fort_2024_07.jpg",
+  "alt": "Anjengo Fort seen from above",
+  "credit": "Athulvis",
+  "licence": "CC BY-SA 4.0",
+  "title": "Anchuthengu Fort 2024 07.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Anchuthengu_Fort_2024_07.jpg"
+ },
+ "cottage": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Cottages_at_Wayanad_Adventure_Camp_Karalad_Lake.jpg/1920px-Cottages_at_Wayanad_Adventure_Camp_Karalad_Lake.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Cottages_at_Wayanad_Adventure_Camp_Karalad_Lake.jpg/960px-Cottages_at_Wayanad_Adventure_Camp_Karalad_Lake.jpg",
+  "alt": "Cottage rooms on a green slope",
+  "credit": "Stalinsunnykvj",
+  "licence": "CC BY-SA 4.0",
+  "title": "Cottages at Wayanad Adventure Camp Karalad Lake.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cottages_at_Wayanad_Adventure_Camp_Karalad_Lake.jpg"
+ },
+ "sunset": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Sunset_at_Varkala_Beach_Kerala_India.jpg/1920px-Sunset_at_Varkala_Beach_Kerala_India.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Sunset_at_Varkala_Beach_Kerala_India.jpg/960px-Sunset_at_Varkala_Beach_Kerala_India.jpg",
+  "alt": "Orange sunset over the Arabian Sea",
+  "credit": "Salvatore Barbera from Amsterdam, The Netherlands",
+  "licence": "CC BY-SA 2.0",
+  "title": "Sunset at Varkala Beach Kerala India.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunset_at_Varkala_Beach_Kerala_India.jpg"
+ },
+ "sunsetSand": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Varkala._jpg.jpg/1920px-Varkala._jpg.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Varkala._jpg.jpg/960px-Varkala._jpg.jpg",
+  "alt": "Beach at sunset with people on the sand",
+  "credit": "BHAVAPRIYA J U",
+  "licence": "CC BY-SA 4.0",
+  "title": "Varkala. jpg.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Varkala._jpg.jpg"
+ },
+ "yogaGroup": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Chattai_yoga_asanas_goa_india.jpg/1920px-Chattai_yoga_asanas_goa_india.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Chattai_yoga_asanas_goa_india.jpg/960px-Chattai_yoga_asanas_goa_india.jpg",
+  "alt": "Group yoga practice under a shaded deck",
+  "credit": "Photographer Sirleto",
+  "licence": "CC BY-SA 3.0",
+  "title": "Chattai yoga asanas goa india.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chattai_yoga_asanas_goa_india.jpg"
+ },
+ "yogaSunset": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Yoga_at_Sunset.jpg/1920px-Yoga_at_Sunset.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Yoga_at_Sunset.jpg/960px-Yoga_at_Sunset.jpg",
+  "alt": "Yoga pose on the beach at sunset",
+  "credit": "Dennis Yang from San Francisco, CA, USA",
+  "licence": "CC BY 2.0",
+  "title": "Yoga at Sunset.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yoga_at_Sunset.jpg"
+ },
+ "surf": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sufer_carrying_surfboard_along_the_beach.JPG/1920px-Sufer_carrying_surfboard_along_the_beach.JPG",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sufer_carrying_surfboard_along_the_beach.JPG/960px-Sufer_carrying_surfboard_along_the_beach.JPG",
+  "alt": "Surfer carrying a yellow board into the sea",
+  "credit": "Johntex",
+  "licence": "CC BY 2.5",
+  "title": "Sufer carrying surfboard along the beach.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Sufer_carrying_surfboard_along_the_beach.JPG"
+ },
+ "ride": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Re_accident.jpg/1920px-Re_accident.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Re_accident.jpg/960px-Re_accident.jpg",
+  "alt": "Motorcycle parked beside greenery",
+  "credit": "Hashimmv",
+  "licence": "CC BY-SA 4.0",
+  "title": "Re accident.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Re_accident.jpg"
+ },
+ "_video": {
+  "alt": "Waves at Varkala beach",
+  "credit": "Shishirdasika",
+  "licence": "CC BY-SA 4.0",
+  "title": "Varkala Beach.webm",
+  "page": "https://commons.wikimedia.org/wiki/File:Varkala_Beach.webm",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/Varkala_Beach.webm/Varkala_Beach.webm.720p.vp9.webm",
+  "small": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/Varkala_Beach.webm/Varkala_Beach.webm.720p.vp9.webm"
+ },
+ "scooter": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Bazar_Road%2C_Kochi%2C_India%2C_2_March_2019-3.jpg/1920px-Bazar_Road%2C_Kochi%2C_India%2C_2_March_2019-3.jpg",
+  "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Bazar_Road%2C_Kochi%2C_India%2C_2_March_2019-3.jpg/960px-Bazar_Road%2C_Kochi%2C_India%2C_2_March_2019-3.jpg",
+  "alt": "Scooter parked on a town street",
+  "credit": "Alexey Komarov",
+  "licence": "CC BY-SA 4.0",
+  "title": "Bazar Road, Kochi, India, 2 March 2019-3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bazar_Road,_Kochi,_India,_2_March_2019-3.jpg"
+ }
+}
