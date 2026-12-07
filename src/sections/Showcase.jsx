@@ -149,15 +149,23 @@ export default function Showcase({ id, kicker = 'Experiences', title, subtitle, 
 
     let dragging = false;
     let moved = false;
+    let captured = false;
     let startX = 0;
     let startY = 0;
     let startPos = 0;
     let pointerId = null;
+    let downIndex = -1;
+    let wasCenter = false;
+    let suppressClickUntil = 0;
 
     const onPointerDown = (e) => {
       if (e.button > 0 || e.target.closest('a, button')) return;
+      const card = e.target.closest('.showcase__card');
+      downIndex = card ? Number(card.dataset.index) : -1;
+      wasCenter = Boolean(card && (card.classList.contains('is-center') || downIndex === mod(Math.round(state.pos))));
       dragging = true;
       moved = false;
+      captured = false;
       startX = e.clientX;
       startY = e.clientY;
       startPos = state.pos;
@@ -173,16 +181,22 @@ export default function Showcase({ id, kicker = 'Experiences', title, subtitle, 
       if (!dragging) return;
       const dx = e.clientX - startX;
       const dy = e.clientY - startY;
+      const threshold = e.pointerType === 'touch' ? 14 : 6;
       if (!moved) {
-        if (Math.abs(dy) > Math.abs(dx) && Math.abs(dy) > 6) {
+        if (Math.abs(dy) > Math.abs(dx) && Math.abs(dy) > 8) {
           dragging = false;
           scheduleAuto(2400);
           return;
         }
-        if (Math.abs(dx) > 6) {
+        if (Math.abs(dx) > threshold) {
           moved = true;
           stage.classList.add('is-dragging');
-          stage.setPointerCapture?.(pointerId);
+          try {
+            stage.setPointerCapture?.(pointerId);
+            captured = true;
+          } catch {
+            captured = false;
+          }
         }
       }
       if (moved) {
@@ -191,12 +205,26 @@ export default function Showcase({ id, kicker = 'Experiences', title, subtitle, 
       }
     };
 
-    const endDrag = () => {
+    const endDrag = (e) => {
       if (!dragging) return;
+      const didMove = moved;
       dragging = false;
+      moved = false;
       stage.classList.remove('is-dragging');
-      if (moved) animateTo(Math.round(state.pos), 0.55, 'power3.out');
-      else scheduleAuto(2400);
+      if (captured) {
+        captured = false;
+        try {
+          if (stage.hasPointerCapture?.(pointerId)) stage.releasePointerCapture(pointerId);
+        } catch {
+          // ignore release errors
+        }
+      }
+      if (didMove && e?.type !== 'pointercancel') {
+        suppressClickUntil = performance.now() + 350;
+        animateTo(Math.round(state.pos), 0.55, 'power3.out');
+      } else {
+        animateTo(Math.round(state.pos), 0.35, 'power3.out');
+      }
     };
 
     stage.addEventListener('pointerdown', onPointerDown);
@@ -206,12 +234,12 @@ export default function Showcase({ id, kicker = 'Experiences', title, subtitle, 
 
     const cardHandlers = cardEls.map((c, i) => {
       const handler = (e) => {
-        if (moved) {
+        if (performance.now() < suppressClickUntil) {
           e.preventDefault();
-          moved = false;
           return;
         }
-        if (i !== mod(Math.round(state.pos))) {
+        const isCurrent = i === mod(Math.round(state.pos)) || (wasCenter && i === downIndex);
+        if (!isCurrent) {
           e.preventDefault();
           goToIndex(i);
         } else if (!e.target.closest('a, button')) {

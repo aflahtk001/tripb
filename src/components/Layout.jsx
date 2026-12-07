@@ -17,7 +17,7 @@ export default function Layout({ service = 'general', button = 'Plan Your Trip',
         <Icon name="wa" />
         <span>General enquiry</span>
       </SmartLink>
-      <SmartLink className="sticky" to={waLink(service)}>
+      <SmartLink className="sticky" to={waLink(service)} aria-label={button}>
         <Icon name="wa" />
         <span>{button}</span>
       </SmartLink>

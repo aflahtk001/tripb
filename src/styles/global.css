@@ -1338,7 +1338,9 @@ main:has(> .faq:last-child)+.footer::before{content:"";position:absolute;top:0;l
   .cols__marquee .tile::after{inset:36% 0 0;background:linear-gradient(transparent,rgba(11,31,63,.86))}
   .cols__marquee .tile strong{left:10px;right:10px;bottom:10px;font-size:13px;line-height:1.18}
   .cols__end{margin-top:36px}
-  .sticky{display:flex;position:fixed;z-index:40;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));height:56px;border-radius:99px;align-items:center;justify-content:center;gap:10px;background:var(--navy);color:#fff;font-weight:600;box-shadow:0 10px 30px rgba(11,31,63,.42);border:1px solid rgba(220,230,244,.38)}
+  .sticky{display:flex;position:fixed;z-index:40;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));width:56px;height:56px;padding:0;border-radius:50%;align-items:center;justify-content:center;background:var(--navy);color:#fff;box-shadow:0 12px 30px rgba(11,31,63,.38);border:1px solid rgba(220,230,244,.38)}
+  .sticky .ico{width:26px;height:26px}
+  .sticky span{display:none}
 }
 @media (hover:hover) and (max-width:640px){
   .cols__row:hover .cols__track{animation-play-state:paused}
