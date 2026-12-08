@@ -22,17 +22,17 @@ export const ghost = ['BOOK ON WHATSAPP', 'NO ONLINE PAYMENT', 'VARKALA, KERALA'
 export const showcasePhotos = {
   stays: { src: '/assets/images/experiences/Foldex-70.webp', alt: 'Modern balcony retreat with wooden chairs overlooking palm trees' },
   surfing: { src: '/assets/images/experiences/surfing.webp?v=2', alt: 'Surfers practising board pop-ups along the coast' },
-  rentals: { src: '/assets/images/experiences/Foldex-71.webp', alt: 'Royal Enfield Himalayan motorcycle parked on the beach by the sea' },
-  yoga: { src: '/assets/images/experiences/Foldex-73.webp', alt: 'Group yoga session inside an open-air coastal shala overlooking palms' },
   kayaking: { src: '/assets/images/experiences/Foldex-72.webp', alt: 'Canoe and kayakers paddling through lush mangrove backwaters' },
+  yoga: { src: '/assets/images/experiences/Foldex-73.webp', alt: 'Group yoga session inside an open-air coastal shala overlooking palms' },
+  rentals: { src: '/assets/images/experiences/Foldex-71.webp', alt: 'Royal Enfield Himalayan motorcycle parked on the beach by the sea' },
 };
 
 export const thumbPhotos = {
   stays: '/assets/images/thumbs/stays.webp',
   surfing: '/assets/images/thumbs/surfing.webp',
-  rentals: '/assets/images/thumbs/rentals.webp',
-  yoga: '/assets/images/thumbs/yoga.webp',
   kayaking: '/assets/images/thumbs/kayaking.webp',
+  yoga: '/assets/images/thumbs/yoga.webp',
+  rentals: '/assets/images/thumbs/rentals.webp',
 };
 
 export const whyPhotos = [

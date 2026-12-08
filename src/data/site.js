@@ -17,9 +17,9 @@ export const messages = {
   general: 'Hi Trip B Varkala! I would like to know more about your services.',
   stays: 'Hi, I would like to enquire about available rooms and pricing.',
   surfing: 'Hi, I would like to know more about your surfing sessions.',
-  rentals: 'Hi, I would like to enquire about scooter and bike rentals.',
-  yoga: 'Hi, I would like to know more about your yoga sessions.',
   kayaking: 'Hi, I would like to enquire about your kayaking experiences.',
+  yoga: 'Hi, I would like to know more about your yoga sessions.',
+  rentals: 'Hi, I would like to enquire about scooter and bike rentals.',
 };
 
 export const picks = photos;
@@ -45,9 +45,9 @@ export const navLinks = [
 export const services = [
   { id: 'stays', name: 'Rooms & Stays', short: 'Stays', url: '/stays/', button: 'Enquire About Rooms', photo: 'cottage', line: 'Wake up to palms and sea air.' },
   { id: 'surfing', name: 'Surfing', short: 'Surf', url: '/surfing/', button: 'Enquire About Surfing', photo: 'surf', line: 'Learn on warm Arabian Sea waves.' },
-  { id: 'rentals', name: 'Scooter & Bike Rentals', short: 'Ride', url: '/rentals/', button: 'Enquire About Rentals', photo: 'ride', line: 'Take the coast road at your pace.' },
-  { id: 'yoga', name: 'Yoga & Wellness', short: 'Yoga', url: '/yoga/', button: 'Enquire About Sessions', photo: 'yogaSunset', line: 'Breathe with the tide.' },
   { id: 'kayaking', name: 'Kayaking', short: 'Kayak', url: '/kayaking/', button: 'Enquire About Kayaking', photo: 'kayak', line: 'Paddle quiet backwaters and mangroves.' },
+  { id: 'yoga', name: 'Yoga & Wellness', short: 'Yoga', url: '/yoga/', button: 'Enquire About Sessions', photo: 'yogaSunset', line: 'Breathe with the tide.' },
+  { id: 'rentals', name: 'Scooter & Bike Rentals', short: 'Ride', url: '/rentals/', button: 'Enquire About Rentals', photo: 'ride', line: 'Take the coast road at your pace.' },
 ];
 
 export const places = [

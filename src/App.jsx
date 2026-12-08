@@ -24,12 +24,12 @@ function AppRoutes() {
         <Route path="/stays/" element={<ServicePage id="stays" />} />
         <Route path="/surfing" element={<ServicePage id="surfing" />} />
         <Route path="/surfing/" element={<ServicePage id="surfing" />} />
-        <Route path="/rentals" element={<ServicePage id="rentals" />} />
-        <Route path="/rentals/" element={<ServicePage id="rentals" />} />
-        <Route path="/yoga" element={<ServicePage id="yoga" />} />
-        <Route path="/yoga/" element={<ServicePage id="yoga" />} />
         <Route path="/kayaking" element={<ServicePage id="kayaking" />} />
         <Route path="/kayaking/" element={<ServicePage id="kayaking" />} />
+        <Route path="/yoga" element={<ServicePage id="yoga" />} />
+        <Route path="/yoga/" element={<ServicePage id="yoga" />} />
+        <Route path="/rentals" element={<ServicePage id="rentals" />} />
+        <Route path="/rentals/" element={<ServicePage id="rentals" />} />
         <Route path="/credits" element={<CreditsPage />} />
         <Route path="/credits/" element={<CreditsPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
