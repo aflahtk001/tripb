@@ -6,8 +6,8 @@ export default function HeroFull({
   title = 'Trip B Varkala',
   button = 'Explore the Experience',
   href = '#experiences',
-  image = '/assets/images/hero/Foldex-69.webp',
-  mobileImage = '/assets/images/hero/Foldex-67.webp',
+  image = '/assets/images/hero/home-hero-desktop.webp',
+  mobileImage = '/assets/images/hero/home-hero-mobile.webp',
   imageAlt = 'Kayaker paddling along calm coastal waters framed by tropical foliage and Varkala cliffs',
 }) {
   const brandRef = useRef(null);
