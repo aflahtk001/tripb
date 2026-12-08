@@ -45,11 +45,11 @@ export default function Navbar() {
   }, []);
 
   const setMenu = useCallback((open) => {
-    clearTimeout(closeTimerRef.current);
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const menuItems = getMenuItems();
 
     if (open) {
+      clearTimeout(closeTimerRef.current);
       menuOpenRef.current = true;
       setMenuClosing(false);
       setMenuOpen(true);
@@ -65,6 +65,7 @@ export default function Navbar() {
       return;
     }
 
+    // A repeat close (link click, then route change) must not cancel the pending unlock.
     if (!menuOpenRef.current) return;
     menuOpenRef.current = false;
     setMenuOpen(false);

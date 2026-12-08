@@ -52,7 +52,9 @@ export default function ServicePage({ id }) {
   });
 
   return (
-    <Layout service={id} button={s.button}>
+    // Keyed so each experience gets fresh DOM: GSAP pinning re-parents sections,
+    // which crashes React if it tries to reuse them across pages.
+    <Layout key={id} service={id} button={s.button}>
       <Hero
         kicker={s.name}
         title={o.h1}
